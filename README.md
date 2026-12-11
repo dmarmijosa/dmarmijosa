@@ -2,7 +2,7 @@
 <h3 align="center">Senior Full Stack Developer · Angular & NestJS · AI-assisted development</h3>
 
 <p align="center">
-  📍 Ciutadella de Menorca, Spain (EU resident) · 🌍 Open to remote work (Spain, Europe & international) · 🗣️ Spanish (native) / English (B1)
+  📍 Spain (EU resident) · 🌍 Open to remote work (Spain, Europe & international) · 🗣️ Spanish (native) / English (B1)
 </p>
 
 <p align="center">
